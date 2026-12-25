@@ -1,0 +1,7 @@
+target/
+node_modules/
+dist/
+test_snapshots/
+*.sqlite
+.env
+.env.*
