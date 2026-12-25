@@ -1,0 +1,13 @@
+{
+  "name": "sedetik",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "contract:test": "cargo test",
+    "contract:build": "stellar contract build --package sedetik-router --out-dir dist",
+    "testnet": "node scripts/testnet.mjs"
+  },
+  "dependencies": {
+    "@stellar/stellar-sdk": "17.4.0"
+  }
+}
