@@ -1,0 +1,11 @@
+{
+  "name": "@sedetik/server",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@sedetik/protocol": "workspace:*",
+    "@stellar/stellar-sdk": "17.4.0",
+    "ws": "^8.23.4"
+  }
+}

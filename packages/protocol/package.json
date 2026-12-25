@@ -1,0 +1,8 @@
+{
+  "name": "@sedetik/protocol",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": { ".": "./src/index.ts", "./chain": "./src/chain.ts" },
+  "dependencies": { "@stellar/stellar-sdk": "17.4.0" }
+}
