@@ -10,5 +10,21 @@
     "open": "2013a1824e02c6c046e5bdb8e49ef8cf50f45d60842b569e5cd3ef11c482c7c2",
     "settle": "191c941c500e6fa7ed74ce32eeb8e9c13849678cf19fb17d23504056875f0e65",
     "close": "7b33e34ef21678acc067376c56ab8058da65851744949a8ed13fde91fa7cce68"
+  },
+  "liveLessons": {
+    "normal": {
+      "channel": "CBUGDDGQ5B5P6V7KCX26GJIDTJ4UJD42DM23XRRDAGFACFH2CQW5FQMW",
+      "open": "68a08f184e73cb6d9ecd8fc1652389af065d95ee4237d197e111853ae05c60d2",
+      "payout": "b464e9df0b26d2ed82f515e5673bc3afbe8cdcd727610b337147253a7d6eb70e",
+      "kind": "closed",
+      "seconds": 9
+    },
+    "vanished": {
+      "channel": "CASCAGH3T5H5V6KC5V2UGYEZTYPWMDV3RPCY7HW2NC2VAIAFJPBKIJ7N",
+      "open": "a15f43f999d3a81ead297d4b7aaa3a38429751123d54aa748e2d2ed5c5af95bb",
+      "payout": "bb18d10f8b282073297961ad811bfbdc76e015d4e7b28a388a63d752bc3e8918",
+      "kind": "settled",
+      "seconds": 5
+    }
   }
 }
